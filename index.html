@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Anu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Serif+Display:ital@0;1&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Decorative floating background shapes -->
+  <div class="background-blobs" aria-hidden="true">
+    <span class="blob blob-one"></span>
+    <span class="blob blob-two"></span>
+    <span class="blob blob-three"></span>
+  </div>
+
+  <header class="hero section">
+    <nav class="top-nav">
+      <a href="#gallery">Gallery</a>
+      <a href="#memories">Memories</a>
+      <a href="#note">Little Note</a>
+      <a href="#message">Message</a>
+    </nav>
+
+    <div class="hero-content reveal">
+      <p class="eyebrow">Made by your friend sheik</p>
+      <div class="hero-badges">
+        <span class="date-pill">April 11</span>
+        <span class="date-pill">5 favorite frames</span>
+        <span class="date-pill">Best friends squad</span>
+      </div>
+
+      <!-- Update Anu's name or the title here -->
+      <h1 class="animated-title" data-text="Happy Birthday, Anu! 🎉">Happy Birthday, Anu! 🎉</h1>
+
+      <p class="hero-text">
+        Anu, your birthday was on April 11, and this page is a little celebration from your friend group.
+        You bring great energy, fun conversations, and so many memorable moments to all of us.
+      </p>
+
+      <div class="hero-actions">
+        <a class="hero-button" href="#gallery">Open the scrapbook</a>
+        <button class="music-toggle" type="button" data-default-label="Play birthday track" data-playing-label="Pause birthday track">
+          Play birthday track
+        </button>
+      </div>
+
+      <!-- Add your own MP3 file in the source below whenever you are ready -->
+      <audio id="birthday-song" preload="none">
+        <source src="" type="audio/mpeg">
+      </audio>
+      <p class="music-status">Music button is ready whenever you want to add a track.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="gallery" class="section">
+      <div class="section-heading reveal">
+        <p class="section-tag">Photo Gallery</p>
+        <h2>April 11, saved in the prettiest way</h2>
+        <p>
+          All the photos you shared are already added here. If you want to add more later,
+          just duplicate a gallery card and update the image path and caption.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Duplicate any gallery card below if you want to add more photos later -->
+        <figure class="gallery-card card-one reveal">
+          <div class="photo-shell">
+            <img class="gallery-photo" src="anu%20bday%20pics/download.jpg" alt="Anu smiling with friends and flowers on her birthday night">
+            <span class="photo-stamp">Birthday glow</span>
+          </div>
+          <figcaption>That exact mix of soft smile, flowers, and chaos in the background feels so perfectly you.</figcaption>
+        </figure>
+
+        <figure class="gallery-card card-two reveal">
+          <div class="photo-shell">
+            <img class="gallery-photo" src="anu%20bday%20pics/download-1.jpg" alt="Anu posing with bouquet on April 11">
+            <span class="photo-stamp">April 11</span>
+          </div>
+          <figcaption>The bouquet, the dress, the whole moment. This looked like a birthday scene from a movie.</figcaption>
+        </figure>
+
+        <figure class="gallery-card card-three reveal">
+          <div class="photo-shell">
+            <img class="gallery-photo" src="anu%20bday%20pics/download-2.jpg" alt="Mirror selfie of Anu and friends">
+            <span class="photo-stamp">Us energy</span>
+          </div>
+          <figcaption>A mirror selfie was always going to make the cut. It is cute, a little messy, and very us.</figcaption>
+        </figure>
+
+        <figure class="gallery-card card-four reveal">
+          <div class="photo-shell">
+            <img class="gallery-photo" src="anu%20bday%20pics/download-3.jpg" alt="Night portrait of Anu holding flowers">
+            <span class="photo-stamp">Soft pink night</span>
+          </div>
+          <figcaption>Even in the darker frame, you still managed to look like the whole night was lit for you.</figcaption>
+        </figure>
+
+        <figure class="gallery-card card-five reveal">
+          <div class="photo-shell">
+            <img class="gallery-photo" src="anu%20bday%20pics/download-4.jpg" alt="Funny bouquet edit with a face placed into flowers">
+            <span class="photo-stamp">Bestie bonus</span>
+          </div>
+          <figcaption>
+            This had to stay. Every birthday album needs one chaotic photo that captures the fun side too.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="memories" class="section memories-section">
+      <div class="section-heading reveal">
+        <p class="section-tag">Our Memories</p>
+        <h2>Little pieces of the night I want to keep forever</h2>
+      </div>
+
+      <div class="memory-list">
+        <!-- Edit these memory cards with your own words any time -->
+        <article class="memory-card reveal">
+          <span class="memory-number">01</span>
+          <h3>The way April 11 felt</h3>
+          <p>
+            It felt fun, lively, and full of good vibes.
+            The kind of birthday evening everyone remembers for a long time.
+          </p>
+        </article>
+
+        <article class="memory-card reveal">
+          <span class="memory-number">02</span>
+          <h3>The photos that already feel nostalgic</h3>
+          <p>
+            Every frame from this night feels like proof that happy moments do not have to be big to be unforgettable.
+            They just need the right people in them.
+          </p>
+        </article>
+
+        <article class="memory-card reveal">
+          <span class="memory-number">03</span>
+          <h3>That bestie kind of comfort</h3>
+          <p>
+            You are one of those friends who can make things feel easy, safe, and fun all at once.
+            That is why celebrating your birthday felt so natural.
+          </p>
+        </article>
+
+        <article class="memory-card reveal">
+          <span class="memory-number">04</span>
+          <h3>The playful side of us</h3>
+          <p>
+            Between the pretty portraits and the funny edits, this page gets to hold both versions of us:
+            the organized one and the absolutely unhinged bestie one.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="note" class="section note-section">
+      <div class="note-layout">
+        <article class="bestie-note reveal">
+          <p class="section-tag">Small Note</p>
+          <h2>A tiny note for my bestie</h2>
+          <p>
+            Being your friend is one of my favorite parts of life.
+            Thank you for all the laughs, random plans, support, and memories.
+            You make every hangout better just by being there.
+          </p>
+          <p class="note-signoff">Forever your bestie, sheik.</p>
+        </article>
+
+        <aside class="mini-note reveal">
+          <p class="mini-tag">Why this page exists</p>
+          <p>
+            Because one birthday message was not enough.
+            You deserved a full birthday page from your people.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="message" class="section final-message">
+      <div class="message-card reveal">
+        <p class="section-tag">Heartfelt Message</p>
+        <h2>To Anu, always</h2>
+        <!-- Personalize this final message whenever you want -->
+        <p>
+          Your birthday may be on April 11, but your positive vibe deserves celebration all year.
+          Thank you for being such an important part of our friend circle and for making regular days more fun.
+          I hope this year brings you growth, confidence, health, good surprises, and lots of laughter.
+          No matter how busy life gets, I am always grateful to have you as one of my closest friends.
+        </p>
+        <p class="signature">From your friend, sheik</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

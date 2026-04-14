@@ -1,0 +1,4 @@
+# Local runtime files (not part of the website)
+*.log
+*.pid
+public_url.txt
